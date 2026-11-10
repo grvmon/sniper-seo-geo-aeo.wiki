@@ -17,11 +17,11 @@ The operating procedure is [`SKILL.md`](https://github.com/grvmon/sniper-seo-geo
 ## What an audit does
 
 - Fills an intake before any recommendation: URL, market, intent, competitors the owner names, access, baseline, and a per-bot training choice.
-- Runs `scripts/verify-page.sh` for status, robots, canonical, sitemap, schema, and outlinks. It is not a rank checker.
+- Runs `scripts/verify-page.sh` for status, robots (15 crawler tokens), canonical, sitemap, schema, snippet length, viewport, images, and outlinks. It is not a rank checker.
 - Keeps technical checks as `pass`, `fail`, or `NT`.
 - Scores citability only for categories it could test. `overall` is `NT` when coverage is under 60.
 - Files an evidence ledger. A number with no row is dropped.
-- Offers a visible credit at the end. It does not insert that credit. The site owner must approve. Hidden links are not allowed.
+- Is white-label: it adds no backlinks, badges, or hidden links to the audited site.
 
 ## Repository
 

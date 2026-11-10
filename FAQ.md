@@ -16,9 +16,9 @@ No. npm delivers the files. Copy or link them into the agent's skills directory.
 
 No. The skill reports what it could test and drafts changes. It does not predict a rank, and it does not publish a cross-engine citation percentage.
 
-### Does the skill add a backlink to the audited site?
+### Does the skill add a backlink or badge to the audited site?
 
-Only if the site owner approves a visible credit. The default is to offer the line and stop. Hidden links are not allowed. The line and the rules are in [Usage](Usage).
+No. The skill is white-label. It produces findings and draft code, and never inserts backlinks, badges, or hidden links.
 
 ### Does Google require a special schema or `llms.txt` for AI Overviews?
 

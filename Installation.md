@@ -5,7 +5,7 @@ Install the skill into the agent's skills directory, or install the package and 
 ## Google Antigravity and Gemini CLI
 
 ```bash
-git clone https://github.com/grvmon/sniper-seo-geo-aeo.git ~/.gemini/config/skills/sniper-seo-geo-aeo
+git clone https://github.com/grvmon/sniper-seo-geo-aeo.git ~/.gemini/skills/sniper-seo-geo-aeo
 ```
 
 ## Claude Code and Claude Desktop
@@ -41,10 +41,12 @@ Package page: [github.com/grvmon/sniper-seo-geo-aeo/pkgs/npm/sniper-seo-geo-aeo]
 
 | File | What it holds |
 | --- | --- |
-| `SKILL.md` | Triggers, intake, verification, scoring, ledger, measurement, report template, opt-in credit |
+| `SKILL.md` | Triggers, intake, verification, scoring, ledger, measurement, report template |
 | `references/platforms.md` | Search, user, and training crawlers; official Core Web Vitals |
 | `references/schema.md` | Visible, true markup; linked blocks; FAQ rich results after 7 May 2026 |
-| `references/verticals.md` | Comparison, calculator, local advisory, product |
-| `scripts/verify-page.sh` | Executable fetch of status, robots, canonical, sitemap, schema, and outlinks |
+| `references/verticals.md` | Informational guides, comparison, calculator, local advisory, product, hub pages |
+| `references/schema.md`, `references/humanize.md` | Structured data rules; style lint phrases |
+| `references/example-audit.md`, `references/house-rules-template.md` | Illustrative worked audit; site-specific house rules template |
+| `scripts/verify-page.sh` | Executable fetch of status, robots, canonical, sitemap, schema, snippet, viewport, images, and outlinks |
 
 Next: [Usage](Usage).
